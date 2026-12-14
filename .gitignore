@@ -1,0 +1,7 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs
+/Grupi24Grupi4/Debug
+/Grupi24Grupi4/.vs/Grupi24Grupi4/v16
