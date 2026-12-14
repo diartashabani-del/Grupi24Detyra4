@@ -4,12 +4,22 @@
 #include <iostream>
 using namespace std;
 
-//Funksioni Diartes
+// Funksionet e Diartes
 double mbledhja(double a, double b) {
     return a + b;
 }
+
 double zbritja(double a, double b) {
     return a - b;
+}
+
+// Funksionet e Arizones
+double shumezimi(double a, double b) {
+    return a * b;
+}
+
+double pjestimi(double a, double b) {
+    return a / b;
 }
 
 int main()
@@ -17,7 +27,7 @@ int main()
     char operatori;
     double num1, num2;
     cout << "-----Kalkulatori i Grupit 24-----\n";
-    fillim:
+fillim:
     cout << "Shkruani Llogaritjen qe deshironi: ";
     cin >> num1 >> operatori >> num2;
     switch (operatori) {
@@ -27,11 +37,20 @@ int main()
     case '-':
         cout << "Rezultati: " << zbritja(num1, num2) << endl;
         break;
+    case '*':
+        cout << "Rezultati: " << shumezimi(num1, num2) << endl;
+        break;
+    case '/':
+        if (num2 != 0) {
+            cout << "Rezultati: " << pjestimi(num1, num2) << endl;
+        }
+        else {
+            cout << "Gabim! Nuk lejohet pjestimi me zero.\n";
+        }
+        break;
     default:
-        cout << "Keni zgjedhur nje operator te gabuar!!Provo Perseri ";
+        cout << "Keni zgjedhur nje operator te gabuar!! Provo Perseri \n";
         goto fillim;
     }
     return 0;
 }
-
-
