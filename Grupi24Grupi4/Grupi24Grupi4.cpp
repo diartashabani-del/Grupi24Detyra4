@@ -54,3 +54,8 @@ fillim:
     }
     return 0;
 }
+double perqindja(double a, double b) {
+    return (a * b) / 100.0;
+}case '%':
+        cout << "Rezultati: " << perqindja(num1, num2) << endl;
+        break;
