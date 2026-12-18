@@ -1,3 +1,22 @@
+// Grupi24Grupi4.cpp : This file contains the 'main' function. Program execution begins and ends there.
+//
+
+#include <iostream>
+using namespace std;
+
+//Funksioni Diartes
+double mbledhja(double a, double b) {
+    return a + b;
+}
+
+double zbritja(double a, double b) {
+    return a - b;
+}
+
+//Funksioni i perqindjes
+double perqindja(double a, double b) {
+    return (a * b) / 100.0;
+}
 
 int main()
 {
@@ -8,6 +27,12 @@ int main()
     cout << "Shkruani Llogaritjen qe deshironi: ";
     cin >> num1 >> operatori >> num2;
     switch (operatori) {
+    case '+':
+        cout << "Rezultati: " << mbledhja(num1, num2) << endl;
+        break;
+    case '-':
+        cout << "Rezultati: " << zbritja(num1, num2) << endl;
+        break;
     case '%':
         cout << "Rezultati: " << perqindja(num1, num2) << endl;
         break;
