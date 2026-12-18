@@ -1,1 +1,20 @@
 
+int main()
+{
+    char operatori;
+    double num1, num2;
+    cout << "-----Kalkulatori i Grupit 24-----\n";
+    fillim:
+    cout << "Shkruani Llogaritjen qe deshironi: ";
+    cin >> num1 >> operatori >> num2;
+    switch (operatori) {
+    case '%':
+        cout << "Rezultati: " << perqindja(num1, num2) << endl;
+        break;
+    default:
+        cout << "Keni zgjedhur nje operator te gabuar!!Provo Perseri ";
+        goto fillim;
+    }
+
+    return 0;
+}
