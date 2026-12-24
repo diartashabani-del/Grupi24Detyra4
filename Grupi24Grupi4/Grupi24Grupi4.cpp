@@ -33,6 +33,13 @@ double fuqizimi(double a, double b) {
     return pow(a, b);
 }
 
+double rrenja(double a, double b) {
+    if (a < 0) {
+        return -pow(-a, 1.0 / b);
+    }
+    return pow(a, 1.0 / b);
+}
+
 int main()
 {
     char operatori;
@@ -64,6 +71,17 @@ fillim:
         break;
     case '^':
         cout << "Rezultati: " << fuqizimi(num1, num2) << endl;
+        break;
+    case 'r':
+        if (num2 <= 0 || num2 != floor(num2)) {
+            cout << "Gabim! Shkalla duhet te jete numer i plote pozitiv.\n";
+        }
+        else if (num1 < 0 && fmod(num2, 2) == 0) {
+            cout << "Gabim! Nuk lejohet rrenja e shkalles cift e numrit negativ.\n";
+        }
+        else {
+            cout << "Rezultati: " << rrenja(num1, num2) << endl;
+        }
         break;
     default:
         cout << "Keni zgjedhur nje operator te gabuar!! Provo Perseri \n";
