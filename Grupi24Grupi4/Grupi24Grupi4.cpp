@@ -2,6 +2,7 @@
 //
 
 #include <iostream>
+#include <cmath>
 using namespace std;
 
 // Funksionet e Diartes
@@ -25,6 +26,11 @@ double pjestimi(double a, double b) {
 // Funksioni i Arlindes
 double perqindja(double a, double b) {
     return (a * b) / 100.0;
+}
+
+// Funksionet e Saidit
+double fuqizimi(double a, double b) {
+    return pow(a, b);
 }
 
 int main()
@@ -55,6 +61,9 @@ fillim:
         break;
     case '%':
         cout << "Rezultati: " << perqindja(num1, num2) << endl;
+        break;
+    case '^':
+        cout << "Rezultati: " << fuqizimi(num1, num2) << endl;
         break;
     default:
         cout << "Keni zgjedhur nje operator te gabuar!! Provo Perseri \n";
