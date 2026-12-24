@@ -48,8 +48,22 @@ int main()
     double num1, num2;
     string hyrja;
 
-    cout << "-----Kalkulatori i Grupit 24-----\n";
-    cout << "Shkruani q per te dale nga programi.\n";
+        cout << "========================================\n";
+    cout << "       KALKULATORI I GRUPIT 24          \n";
+    cout << "========================================\n";
+    cout << "\nOperacionet e disponueshme:\n\n";
+    cout << "  Operatori   Funksioni      Shembulli\n";
+    cout << "  ------------------------------------\n";
+    cout << "     +        Mbledhja       10 + 5\n";
+    cout << "     -        Zbritja        10 - 5\n";
+    cout << "     *        Shumezimi      10 * 5\n";
+    cout << "     /        Pjesetimi      10 / 5\n";
+    cout << "     %        Perqindja      200 % 15\n";
+    cout << "     ^        Fuqizimi       2 ^ 3\n";
+    cout << "     r        Rrenja         27 r 3\n";
+    cout << "  ------------------------------------\n";
+    cout << "     q        Dalja nga programi\n";
+    cout << "========================================\n";
 
     while (true) {
         cout << "\nShkruani llogaritjen: ";
