@@ -22,6 +22,11 @@ double pjestimi(double a, double b) {
     return a / b;
 }
 
+// Funksioni i Arlindes
+double perqindja(double a, double b) {
+    return (a * b) / 100.0;
+}
+
 int main()
 {
     char operatori;
@@ -48,14 +53,12 @@ fillim:
             cout << "Gabim! Nuk lejohet pjestimi me zero.\n";
         }
         break;
+    case '%':
+        cout << "Rezultati: " << perqindja(num1, num2) << endl;
+        break;
     default:
         cout << "Keni zgjedhur nje operator te gabuar!! Provo Perseri \n";
         goto fillim;
     }
     return 0;
 }
-double perqindja(double a, double b) {
-    return (a * b) / 100.0;
-}case '%':
-        cout << "Rezultati: " << perqindja(num1, num2) << endl;
-        break;
